@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petualangan Asep Pulang - 16-Bit Edition</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+</head>
+<body>
+
+  <div id="arcade-cabinet">
+    <!-- UI HUD ATAS -->
+    <div id="hud">
+      <div class="hud-box">
+        <span class="label">ASEP</span>
+        <div class="hp-track"><div id="hp-fill"></div></div>
+        <div id="buff-indicator" class="buff-tag hidden">🧋 SPRINT AKTIF!</div>
+      </div>
+
+      <div class="hud-box center">
+        <span class="label">ITEM & SENJATA</span>
+        <div class="inventory-row">
+          <span id="inv-batu" class="inv-slot">🪨 BATU: 0</span>
+          <span id="inv-kertas" class="inv-slot">💯 NILAI 100: 0</span>
+        </div>
+      </div>
+
+      <div class="hud-box center">
+        <span class="label">JARAK RUMAH</span>
+        <span id="distance-val" class="value">100%</span>
+        <span id="score-val" class="sub-value">SKOR: 0000</span>
+      </div>
+
+      <div id="boss-hud" class="hud-box hidden">
+        <span class="label boss-name">EMAK (BOS)</span>
+        <div class="hp-track boss"><div id="boss-hp-fill"></div></div>
+      </div>
+    </div>
+
+    <!-- KANVAS GAME PHASER -->
+    <div id="game-canvas"></div>
+
+    <!-- LAYAR MENU / GAME OVER / MENANG -->
+    <div id="ui-overlay">
+      <h1 id="overlay-title">ASEP PULANG KE RUMAH</h1>
+      <p id="overlay-text">
+        Hari sudah malam! Bantu Asep pulang melewati anjing galak &amp; preman.<br><br>
+        🍔 <b>Makanan</b>: Isi Darah &nbsp;|&nbsp; 🧋 <b>Milk Tea</b>: Efek Sprint<br>
+        🪨 <b>Ambil Batu</b> untuk lawan Preman &nbsp;|&nbsp; 💯 <b>Ambil Kertas 100</b> untuk luluhin Emak!
+      </p>
+      <button id="start-btn">MULAI PETUALANGAN</button>
+    </div>
+  </div>
+
+  <div id="controls-bar">
+    <span><kbd>A</kbd><kbd>D</kbd> / <kbd>◀</kbd><kbd>▶</kbd> Jalan</span>
+    <span><kbd>W</kbd> / <kbd>SPASI</kbd> Lompat</span>
+    <span><kbd>S</kbd> / <kbd>▼</kbd> Menunduk</span>
+    <span><kbd>F</kbd> / <kbd>ENTER</kbd> Lempar Item</span>
+  </div>
+
+  <script src="assets/sprites.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
